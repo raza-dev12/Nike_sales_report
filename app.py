@@ -65,10 +65,10 @@ st.markdown("Interactive exploration of product performance, regional profitabil
 # KPI Metrics Row
 col1, col2, col3, col4, col5 = st.columns(5)
 col1.metric("Total Orders", f"{len(filtered_df):,}")
-col2.metric("Total Profit", f"₹{filtered_df['Profit'].sum():,.2f}")
-col3.metric("Avg Profit / Order", f"₹{filtered_df['Profit'].mean():,.2f}")
-col4.metric("Recorded Revenue", f"₹{filtered_df['Revenue'].sum():,.2f}")
-col5.metric("Avg MRP", f"₹{filtered_df['MRP'].mean():,.2f}")
+col2.metric("Total Profit", f"${filtered_df['Profit'].sum():,.2f}")
+col3.metric("Avg Profit / Order", f"${filtered_df['Profit'].mean():,.2f}")
+col4.metric("Recorded Revenue", f"{filtered_df['Revenue'].sum():,.2f}")
+col5.metric("Avg MRP", f"${filtered_df['MRP'].mean():,.2f}")
 
 st.divider()
 
